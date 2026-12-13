@@ -106,7 +106,7 @@ El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclu
 El proyecto está estructurado estrictamente según la **Arquitectura Hexagonal (Puertos y Adaptadores)**:
 
 ```
-app/src/main/java/com/ulpgc/CicloMarket/
+app/src/main/java/com/ulpgc/ciclomarket/
 ├── domain/                    # CAPA DE DOMINIO (Reglas de negocio puras)
 │   ├── model/                 # Entidades: Product, Chat, ChatMessage, UserProfile, etc.
 │   └── ports/
@@ -144,15 +144,19 @@ app/src/main/java/com/ulpgc/CicloMarket/
    - Asegúrate de colocar tu archivo `google-services.json` dentro de la carpeta `app/`:
      `CicloMarket/app/google-services.json`
 
-3. **Compilación del Proyecto:**
-   - **En Windows (PowerShell):**
-     ```powershell
-     ./gradlew assembleDebug
-     ```
-   - **En macOS / Linux:**
-     ```bash
-     ./gradlew assembleDebug
-     ```
+3. **Instalación del APK o Compilación:**
+   - **APK Precompilado:** Puedes instalar directamente la aplicación en tu dispositivo o emulador utilizando el ejecutable incluido en el repositorio:
+     `app/CicloMarket.apk`
+   - **Compilación manual desde código fuente:**
+     - **En Windows (PowerShell):**
+       ```powershell
+       ./gradlew assembleDebug
+       ```
+     - **En macOS / Linux:**
+       ```bash
+       ./gradlew assembleDebug
+       ```
+     - El APK resultante se ubicará en `app/build/outputs/apk/debug/app-debug.apk`.
 
 4. **Ejecución de Pruebas Unitarias:**
    ```powershell
