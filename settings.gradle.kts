@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ProyectoPAMN"
+rootProject.name = "CicloMarket"
 include(":app")
  
