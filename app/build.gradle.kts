@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "com.ulpgc.proyectopamn"
+    namespace = "com.ulpgc.ciclomarket"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.ulpgc.proyectopamn"
+        applicationId = "com.ulpgc.ciclomarket"
         minSdk = 29
         targetSdk = 37
         versionCode = 1

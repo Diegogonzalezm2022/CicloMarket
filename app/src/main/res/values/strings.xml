@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">ProyectoPAMN</string>
-    <string name="app_logo_description">Logo de ProyectoPAMN</string>
+    <string name="app_name">CicloMarket</string>
+    <string name="app_logo_description">Logo de CicloMarket</string>
     <string name="home_sell_title">¿Tienes algo que ya no usas?</string>
     <string name="home_sell_message">Dale una segunda vida y gana un dinero extra.</string>
     <string name="home_sell_button">Vender ahora</string>

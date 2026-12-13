@@ -1,6 +1,6 @@
-# ProyectoPAMN — Plataforma Android de Compraventa e Intercambio
+# CicloMarket — Plataforma Android de Compraventa e Intercambio
 
-[![Run Unit Tests](https://github.com/Diegogonzalezm2022/ProyectoPAMN/actions/workflows/test.yml/badge.svg)](https://github.com/Diegogonzalezm2022/ProyectoPAMN/actions/workflows/test.yml)
+[![Run Unit Tests](https://github.com/Diegogonzalezm2022/CicloMarket/actions/workflows/test.yml/badge.svg)](https://github.com/Diegogonzalezm2022/CicloMarket/actions/workflows/test.yml)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2.10-purple.svg)](https://kotlinlang.org/)
 [![AGP](https://img.shields.io/badge/AGP-9.4.1-blue.svg)](https://developer.android.com/studio/releases/gradle-plugin)
 [![Material Design 3](https://img.shields.io/badge/Material_Design-3-green.svg)](https://m3.material.io/)
@@ -11,7 +11,7 @@ Aplicación móvil nativa para Android destinada a la compraventa e intercambio 
 
 ## 🎯 Descripción y Objetivos
 
-El objetivo principal de **ProyectoPAMN** es ofrecer una experiencia ágil, inclusiva e intuitiva para la gestión de productos de segunda mano, negociación de ofertas de precio y mensajería en tiempo real.
+El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclusiva e intuitiva para la gestión de productos de segunda mano, negociación de ofertas de precio y mensajería en tiempo real.
 
 ### Objetivos Clave del Proyecto:
 * **O1. Recorrido de compraventa completo:** Publicar, buscar, contactar, negociar y cerrar la venta dentro de la aplicación.
@@ -106,7 +106,7 @@ El objetivo principal de **ProyectoPAMN** es ofrecer una experiencia ágil, incl
 El proyecto está estructurado estrictamente según la **Arquitectura Hexagonal (Puertos y Adaptadores)**:
 
 ```
-app/src/main/java/com/ulpgc/proyectopamn/
+app/src/main/java/com/ulpgc/CicloMarket/
 ├── domain/                    # CAPA DE DOMINIO (Reglas de negocio puras)
 │   ├── model/                 # Entidades: Product, Chat, ChatMessage, UserProfile, etc.
 │   └── ports/
@@ -136,13 +136,13 @@ app/src/main/java/com/ulpgc/proyectopamn/
 
 1. **Clonar el Repositorio:**
    ```bash
-   git clone https://github.com/Diegogonzalezm2022/ProyectoPAMN.git
-   cd ProyectoPAMN
+   git clone https://github.com/Diegogonzalezm2022/CicloMarket.git
+   cd CicloMarket
    ```
 
 2. **Configuración de Firebase (`google-services.json`):**
    - Asegúrate de colocar tu archivo `google-services.json` dentro de la carpeta `app/`:
-     `ProyectoPAMN/app/google-services.json`
+     `CicloMarket/app/google-services.json`
 
 3. **Compilación del Proyecto:**
    - **En Windows (PowerShell):**

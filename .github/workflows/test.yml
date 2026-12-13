@@ -41,15 +41,15 @@ jobs:
             echo '{
               "project_info": {
                 "project_number": "123456789",
-                "project_id": "proyectopamn",
-                "storage_bucket": "proyectopamn.appspot.com"
+                "project_id": "CicloMarket",
+                "storage_bucket": "CicloMarket.appspot.com"
               },
               "client": [
                 {
                   "client_info": {
                     "mobilesdk_app_id": "1:123456789:android:abcdef",
                     "android_client_info": {
-                      "package_name": "com.ulpgc.proyectopamn"
+                      "package_name": "com.ulpgc.ciclomarket"
                     }
                   },
                   "oauth_client": [],
