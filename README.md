@@ -79,6 +79,7 @@ El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclu
 ## 🛠️ Tecnologías, Dependencias y Versiones
 
 ### Entorno y Herramientas:
+* **Versión de la App:** `1.0` (versionCode `1`)
 * **JDK:** Java 17 / Java 21 (Temurin / OpenJDK)
 * **Kotlin:** `2.2.10`
 * **Android Gradle Plugin (AGP):** `9.4.1`
