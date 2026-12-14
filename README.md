@@ -9,7 +9,7 @@ Aplicación móvil nativa para Android destinada a la compraventa e intercambio 
 
 ---
 
-## 🎯 Descripción y Objetivos
+## Descripción y Objetivos
 
 El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclusiva e intuitiva para la gestión de productos de segunda mano, negociación de ofertas de precio y mensajería en tiempo real.
 
@@ -22,49 +22,49 @@ El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclu
 
 ---
 
-## 👥 Autores
+## Autores
 
 * **Diego González Medina** [@Diegogonzalezm2022](https://github.com/Diegogonzalezm2022)
 * **Pablo Campos Rico** [@PabloCamposRico](https://github.com/pabr0)
 
 ---
 
-## ✨ Funcionalidades Principales
+## Funcionalidades Principales
 
-### 👤 1. Autenticación y Perfil de Usuario
+### 1. Autenticación y Perfil de Usuario
 - **Acceso Flexible:** Inicio de sesión y registro de usuarios mediante Email y Contraseña.
 - **Gestión de Perfil:** Edición de avatar (galería o captura con cámara), nombre, teléfono y descripción.
 - **Seguridad:** Cierre de sesión y eliminación de cuenta con confirmación mediante reautenticación.
 
-### 🛍️ 2. Catálogo General (Home)
+### 2. Catálogo General (Home)
 - **Secciones Inteligentes:** Novedades y productos destacados por menos de 10 €.
 - **Filtros por Categoría (`ProductTag`):** Electrónica, Moda, Deportes, Hogar, Vehículos, etc.
 - **Búsqueda en Tiempo Real:** Búsqueda insensible a tildes y mayúsculas/minúsculas.
 - **Regla de Negocio:** Exclusión automática de productos propios y productos vendidos en la vista principal.
 
-### 📝 3. Publicación y Edición de Productos
+### 3. Publicación y Edición de Productos
 - **Soporte Multi-Imagen:** Selección múltiple desde Galería o captura con Cámara.
 - **Drag & Drop Interactivo:** Reordenamiento mediante gesto de arrastrar y soltar con auto-scroll continuo de margen.
-- **Imagen Principal:** Asignación automática de la portada (`⭐ Principal`) al elemento situado en la primera posición (`#1`).
+- **Imagen Principal:** Asignación automática de la portada (` Principal`) al elemento situado en la primera posición (`#1`).
 - **Control de Precios:** Almacenamiento en céntimos (`Long`) para evitar errores de precisión flotante.
 
-### ❤️ 4. Sección de Favoritos
+### 4. Sección de Favoritos
 - **Marcado Rápido:** Botón con icono de corazón (❤️/🤍) en la vista detallada de producto.
 - **Pestaña Dedicada:** Vista organizada de productos guardados con opción de eliminación en tiempo real.
 
-### 💬 5. Mensajería en Tiempo Real y Ofertas
+### 5. Mensajería en Tiempo Real y Ofertas
 - **Chats Únicos por Producto:** Conversación independiente para cada conjunto `(Producto, Comprador, Vendedor)`.
 - **Organización por Pestañas:** Secciones diferenciadas para **"Comprando"** y **"Vendiendo"**.
 - **Ofertas de Precio:** Envío de ofertas de negociación con capacidad para **Aceptar** o **Rechazar**.
 - **Diseño Adaptativo:** Burbujas de mensaje con ancho dinámico según la longitud del texto.
 
-### 🔔 6. Notificaciones Push en Segundo Plano
+### 6. Notificaciones Push en Segundo Plano
 - **Integración con FCM:** Emisión de notificaciones locales y notificaciones PUSH a través de **Firebase Cloud Functions** en la nube de Google (`europe-west1`).
 - **Contexto de Producto:** Notificaciones emergentes personalizadas que incluyen el título del producto asociado.
 
 ---
 
-## 📱 Capturas de Pantalla
+## Capturas de Pantalla
 
 | Catálogo General (Home) | Detalle del Producto | Editor (Formulario) | Editor (Drag & Drop) |
 | :---: | :---: | :---: | :---: |
@@ -76,7 +76,7 @@ El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclu
 
 ---
 
-## 🛠️ Tecnologías, Dependencias y Versiones
+## Tecnologías, Dependencias y Versiones
 
 ### Entorno y Herramientas:
 * **Versión de la App:** `1.0` (versionCode `1`)
@@ -102,7 +102,7 @@ El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclu
 
 ---
 
-## 🏛️ Resumen de la Arquitectura
+## Resumen de la Arquitectura
 
 El proyecto está estructurado estrictamente según la **Arquitectura Hexagonal (Puertos y Adaptadores)**:
 
@@ -127,7 +127,7 @@ app/src/main/java/com/ulpgc/ciclomarket/
 
 ---
 
-## ⚙️ Configuración, Compilación y Ejecución
+## Configuración, Compilación y Ejecución
 
 ### Requisitos Previos:
 1. **Android Studio:** Android Studio 2026.2.1 (o superior) con Android SDK 37 y SDK Build-Tools instalados.
@@ -173,6 +173,6 @@ app/src/main/java/com/ulpgc/ciclomarket/
 
 ---
 
-## 🧪 Integración Continua (CI/CD)
+## Integración Continua (CI/CD)
 
 El proyecto cuenta con un workflow automatizado en **GitHub Actions** ([.github/workflows/test.yml](.github/workflows/test.yml)) que ejecuta automáticamente la suite completa de **39 pruebas unitarias** ante cada `push` o `pull_request` enviado a las ramas `main`, `develop` y `master`.
