@@ -22,10 +22,15 @@ El objetivo principal de **CicloMarket** es ofrecer una experiencia ágil, inclu
 
 ---
 
-## 👥 Autores
+## 👥 Autores y Reparto de Tareas
 
-* **Diego González Medina** [@Diegogonzalezm2022](https://github.com/Diegogonzalezm2022)
 * **Pablo Campos Rico** [@PabloCamposRico](https://github.com/pabr0)
+* **Diego González Moreno** [@Diegogonzalezm2022](https://github.com/Diegogonzalezm2022)
+
+| Integrante | Aportaciones principales |
+| :--- | :--- |
+| **Pablo Campos Rico** | Reglas del proyecto, footer, login inicial y logout; arreglos de autenticación; productos (dominio, Mis productos, editor); Inicio y detalle; revisión y mejoras del chat (tiempo real, ofertas, fotos), favoritos, etiquetas y filtros; notificaciones con FCM, Cloud Function y patrón Observer; cierre de venta; reglas de Firestore; tema, logo y rediseño; datos de prueba. |
+| **Diego González Moreno** | Estructura hexagonal inicial (release 0.0.1); integración con Firebase (Auth, Firestore, Storage); perfil de usuario con foto; fotos de producto (galería, cámara, reordenar); primera versión de favoritos y del chat; primera versión de las notificaciones y despliegue inicial de la Cloud Function. |
 
 ---
 
@@ -145,7 +150,7 @@ app/src/main/java/com/ulpgc/ciclomarket/
    - Asegúrate de colocar tu archivo `google-services.json` dentro de la carpeta `app/`:
      `CicloMarket/app/google-services.json`
 
-3. **Instalación del APK o Compilación:**
+3. **Instalación del APK Precompilado o Compilación:**
    - **APK Precompilado:** Puedes instalar directamente la aplicación en tu dispositivo o emulador utilizando el ejecutable incluido en el repositorio:
      `app/CicloMarket.apk`
    - **Compilación manual desde código fuente:**
